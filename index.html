@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonida Atlas · Mapa y guía de platino GTA VI (PS5)</title>
+<style>
+:root{--bg:#0e0b16;--panel:#1a1426;--ink:#f4eefc;--mute:#a89cbd;--pink:#ff4fa3;--cyan:#33e1ff;--gold:#ffc94d;--silver:#c9d3e0;--bronze:#d98b53;--plat:#9ad8ff}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px 16px;text-align:center;background:linear-gradient(120deg,#ff4fa333,#33e1ff22)}
+h1{margin:0;font-size:clamp(22px,4vw,34px);letter-spacing:.5px}
+h1 span{color:var(--pink)}
+nav{display:flex;justify-content:center;gap:8px;margin-top:12px}
+nav a{color:var(--ink);text-decoration:none;padding:6px 14px;border:1px solid #ffffff33;border-radius:99px}
+nav a:hover{border-color:var(--pink)}
+main{max-width:1200px;margin:auto;padding:16px}
+section{margin-bottom:40px}
+h2{border-left:4px solid var(--pink);padding-left:10px}
+.note{color:var(--mute);font-size:13px}
+/* mapa */
+.mapwrap{display:grid;grid-template-columns:1fr 280px;gap:12px}
+@media(max-width:800px){.mapwrap{grid-template-columns:1fr}}
+#map{width:100%;aspect-ratio:1;background:#0b2a44;border-radius:12px;cursor:grab;touch-action:none;user-select:none}
+#map.adding{cursor:crosshair}
+#map text{fill:#fff;font-weight:700;paint-order:stroke;stroke:#0008;stroke-width:4px;pointer-events:none}
+.pin{cursor:pointer}
+.pin:hover circle{stroke:#fff;stroke-width:3}
+aside{background:var(--panel);border-radius:12px;padding:12px}
+aside label{display:block}
+button{background:var(--pink);color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer;font:inherit}
+button.alt{background:#ffffff1a}
+#info{margin-top:10px;padding:10px;background:#0006;border-radius:8px;min-height:80px}
+#mine li{cursor:pointer}
+/* trofeos */
+.bar{height:14px;background:#ffffff1a;border-radius:99px;overflow:hidden;margin:8px 0}
+.bar div{height:100%;background:linear-gradient(90deg,var(--pink),var(--cyan));width:0;transition:width .3s}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:10px}
+.phase{background:var(--panel);border-radius:12px;padding:12px 16px;margin-bottom:16px}
+.phase h3{margin:4px 0}
+.t{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid #ffffff12}
+.t input{margin-top:5px;width:18px;height:18px;accent-color:var(--pink)}
+.t.done{opacity:.45}
+.t.done b{text-decoration:line-through}
+.tier{font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;color:#111;white-space:nowrap}
+.Platino{background:var(--plat)}.Oro{background:var(--gold)}.Plata{background:var(--silver)}.Bronce{background:var(--bronze)}
+.tag{font-size:11px;color:var(--cyan);margin-left:6px}
+.spoil .h b,.spoil .h .d{filter:blur(5px)}
+.spoil .h:hover b,.spoil .h:hover .d{filter:none}
+.hideDone .t.done{display:none}
+footer{text-align:center;color:var(--mute);font-size:12px;padding:24px}
+footer a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Leonida <span>Atlas</span></h1>
+  <div class="note">Mapa interactivo + guía del platino de GTA VI en PS5 · guía de fans, sin relación con Rockstar Games</div>
+  <nav><a href="#mapa">🗺️ Mapa</a><a href="#platino">🏆 Platino</a></nav>
+</header>
+<main>
+
+<section id="mapa">
+  <h2>Mapa interactivo de Leonida</h2>
+  <p class="note">Esquema propio y aproximado (no es el mapa oficial). Rueda o pellizco para zoom, arrastra para mover. Activa «Añadir marca» y haz clic en el mapa para guardar tus propios hallazgos (se guardan en este navegador).</p>
+  <div class="mapwrap">
+    <svg id="map" viewBox="0 0 1000 1000" role="img" aria-label="Mapa esquemático de Leonida">
+      <defs><pattern id="w" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 20q10-6 20 0t20 0" stroke="#ffffff10" fill="none"/></pattern></defs>
+      <rect x="-2000" y="-2000" width="5000" height="5000" fill="url(#w)"/>
+      <g fill="#2f5d3a" stroke="#e9d9a6" stroke-width="4">
+        <path d="M60 120 560 110 600 140 640 130 700 180 740 260 790 360 820 470 850 560 860 650 840 720 800 760 760 740 720 690 660 640 620 560 590 480 560 420 520 380 470 300 420 260 330 230 240 240 150 220 60 210Z"/>
+        <path d="M872 560 884 560 896 690 884 700Z"/>
+        <ellipse cx="780" cy="800" rx="22" ry="9"/><ellipse cx="740" cy="828" rx="26" ry="9"/><ellipse cx="695" cy="850" rx="24" ry="8"/>
+        <ellipse cx="650" cy="866" rx="22" ry="8"/><ellipse cx="605" cy="878" rx="20" ry="7"/><ellipse cx="565" cy="885" rx="24" ry="9"/>
+      </g>
+      <g fill="#1d4a3a" opacity=".8"><path d="M610 560 700 580 780 700 740 720 680 650Z"/></g>
+      <path d="M620 140 680 170 720 230" stroke="#8a7a5a" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <g fill="#ffffff22"><rect x="770" y="560" width="80" height="140" rx="10"/></g>
+      <g id="pins"></g>
+    </svg>
+    <aside>
+      <b>Capas</b>
+      <label><input type="checkbox" data-layer="region" checked> 📍 Regiones</label>
+      <label><input type="checkbox" data-layer="trofeo" checked> 🏆 Lugares de trofeos</label>
+      <label><input type="checkbox" data-layer="mine" checked> ⭐ Mis marcas</label>
+      <p><button id="add">➕ Añadir marca</button> <button class="alt" id="reset">⟲ Centrar</button></p>
+      <div id="info">Haz clic en un punto del mapa.</div>
+      <p><b>Mis marcas</b> <span class="note">(clic para ir, doble clic para borrar)</span></p>
+      <ul id="mine" class="note"></ul>
+      <p class="note">Sin ubicar todavía en este mapa: Starlet Motel (OVNI), Kingpin Bowling, concesionario del Banshee. Añádelos con tus marcas cuando los encuentres.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="platino">
+  <h2>Guía del platino: «Vice Got a Price!»</h2>
+  <p><b>55 trofeos</b> (1 platino, 2 oro, 6 plata, 46 bronce) · <b>~150-200 h</b> · dificultad <b>4-5/10</b> · <b>una sola partida</b>. No hay trofeos confirmados como perdibles, pero tampoco se pueden repetir misiones: alterna varias partidas guardadas manuales por si acaso.</p>
+  <div class="bar"><div id="prog"></div></div>
+  <div class="tools">
+    <span id="count"></span>
+    <label><input type="checkbox" id="spoil" checked> Ocultar spoilers (trofeos ocultos, pasa el ratón para ver)</label>
+    <label><input type="checkbox" id="hideDone"> Ocultar conseguidos</label>
+    <button class="alt" id="clear">Reiniciar progreso</button>
+  </div>
+  <div id="phases"></div>
+</section>
+</main>
+<footer>
+  Datos recopilados de guías de fans (dic. 2026) como <a href="https://gta6info.com/wiki/Trophies_and_Achievements">gta6info</a>, <a href="https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series">GTABase</a> y <a href="https://gta.guide/gta-6/guides/trophies-and-achievements">gta.guide</a>; comprueba los requisitos exactos en la lista de trofeos del juego.<br>
+  Grand Theft Auto VI es marca de Rockstar Games / Take-Two. Web no oficial.
+</footer>
+
+<script>
+// ===== MAPA =====
+// ponytail: coordenadas aproximadas sobre un esquema propio; cambiar por un mapa real con Leaflet si algún día hay uno con licencia.
+const PINS = [
+  {t:'region',x:200,y:170,n:'Port Gellhorn',d:'Costa noroeste. Buen sitio para explorar con la niebla (The Goodtime State) y buscar fauna y vehículos para escanear.'},
+  {t:'region',x:620,y:200,n:'Mount Kalaga',d:'Zona montañosa del norte: caza (Fair Game), base jumps y saltos para Cunning Stunts.'},
+  {t:'region',x:640,y:360,n:'Ambrosia',d:'Interior rural: carreras, gasolineras y tiendas para Retail Therapy.'},
+  {t:'region',x:690,y:620,n:'Grassrivers',d:'Pantanos: muchísima fauna para escanear con el WAiNK y pesca (Baited My Tackle).'},
+  {t:'region',x:810,y:600,n:'Vice City',d:'La ciudad: bancos, joyerías, tiendas, carreras y la mayoría de trofeos secretos.'},
+  {t:'region',x:690,y:830,n:'Leonida Keys',d:'Cayos del sur: vuelos bajo puentes, carreras de lanchas y la base aérea.'},
+  {t:'trofeo',x:790,y:640,n:'VCIA (aeropuerto)',d:'Catch Me If You Can: roba un avión de pasajeros aparcado y vuela 1 km. También misión Hi-Jacked.'},
+  {t:'trofeo',x:830,y:665,n:'Little Cuba – Payday Loans',d:'Bad Luck, I Guess: vuelve a robar el local con Lucía y escapa a pie.'},
+  {t:'trofeo',x:878,y:620,n:'Ocean View – bar de la azotea',d:'In the Beginning: pide un Apple Martini en el bar de la azotea.'},
+  {t:'trofeo',x:560,y:905,n:'Mile Zero Air Station',d:'Challenging Tank: roba un tanque de la base y pelea con él.'},
+];
+const ICON = {region:['#33e1ff','📍'],trofeo:['#ffc94d','🏆'],mine:['#ff4fa3','⭐']};
+const svg = document.getElementById('map'), gp = document.getElementById('pins'), info = document.getElementById('info');
+let mine = JSON.parse(localStorage.mine || '[]'), adding = false, vb = [0,0,1000,1000];
+const show = {region:true,trofeo:true,mine:true};
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function draw(){
+  const all = PINS.concat(mine.map(p => ({...p,t:'mine'}))).filter(p => show[p.t]);
+  gp.innerHTML = all.map((p,i) => `<g class="pin" data-i="${i}" transform="translate(${p.x} ${p.y})">
+    <circle r="${p.t=='region'?16:12}" fill="${ICON[p.t][0]}"/><text y="6" text-anchor="middle" font-size="13" style="stroke:none">${ICON[p.t][1]}</text>
+    ${p.t=='region'?`<text y="38" text-anchor="middle" font-size="22">${esc(p.n)}</text>`:''}</g>`).join('');
+  gp.querySelectorAll('.pin').forEach(el => el.onclick = e => { e.stopPropagation(); const p = all[el.dataset.i];
+    info.innerHTML = `<b>${ICON[p.t][1]} ${esc(p.n)}</b><br>${esc(p.d||'')}`; });
+  document.getElementById('mine').innerHTML = mine.map((p,i) => `<li data-i="${i}">⭐ ${esc(p.n)}</li>`).join('') || '<li>Aún no tienes marcas.</li>';
+  document.querySelectorAll('#mine li[data-i]').forEach(li => {
+    li.onclick = () => { const p = mine[li.dataset.i]; vb = [p.x-150,p.y-150,300,300]; setVB(); info.innerHTML = `<b>⭐ ${esc(p.n)}</b><br>${esc(p.d)}`; };
+    li.ondblclick = () => { if(confirm('¿Borrar esta marca?')){ mine.splice(li.dataset.i,1); save(); } };
+  });
+}
+const save = () => { localStorage.mine = JSON.stringify(mine); draw(); };
+const setVB = () => svg.setAttribute('viewBox', vb.join(' '));
+function pt(e){ const r = svg.getBoundingClientRect(); return [vb[0]+(e.clientX-r.left)/r.width*vb[2], vb[1]+(e.clientY-r.top)/r.height*vb[3]]; }
+
+document.querySelectorAll('[data-layer]').forEach(c => c.onchange = () => { show[c.dataset.layer] = c.checked; draw(); });
+document.getElementById('add').onclick = e => { adding = !adding; svg.classList.toggle('adding', adding); e.target.textContent = adding ? '✖ Cancelar' : '➕ Añadir marca'; };
+document.getElementById('reset').onclick = () => { vb = [0,0,1000,1000]; setVB(); };
+
+svg.addEventListener('wheel', e => { e.preventDefault(); const [x,y] = pt(e), k = e.deltaY > 0 ? 1.15 : 1/1.15;
+  if (vb[2]*k < 80 || vb[2]*k > 2000) return;
+  vb = [x-(x-vb[0])*k, y-(y-vb[1])*k, vb[2]*k, vb[3]*k]; setVB(); }, {passive:false});
+
+// arrastrar (ratón) y pellizcar (táctil) con Pointer Events
+const ptrs = new Map(); let moved = false, lastDist = 0;
+svg.addEventListener('pointerdown', e => { ptrs.set(e.pointerId, e); moved = false; svg.setPointerCapture(e.pointerId); });
+svg.addEventListener('pointermove', e => {
+  if (!ptrs.has(e.pointerId)) return;
+  const prev = ptrs.get(e.pointerId); ptrs.set(e.pointerId, e);
+  const r = svg.getBoundingClientRect();
+  if (ptrs.size === 1) {
+    const dx = e.clientX-prev.clientX, dy = e.clientY-prev.clientY;
+    if (Math.abs(dx)+Math.abs(dy) > 2) moved = true;
+    vb[0] -= dx/r.width*vb[2]; vb[1] -= dy/r.height*vb[3]; setVB();
+  } else if (ptrs.size === 2) {
+    const [a,b] = [...ptrs.values()], d = Math.hypot(a.clientX-b.clientX, a.clientY-b.clientY);
+    if (lastDist) { const k = lastDist/d, c = pt({clientX:(a.clientX+b.clientX)/2, clientY:(a.clientY+b.clientY)/2});
+      if (vb[2]*k >= 80 && vb[2]*k <= 2000) { vb = [c[0]-(c[0]-vb[0])*k, c[1]-(c[1]-vb[1])*k, vb[2]*k, vb[3]*k]; setVB(); } }
+    lastDist = d; moved = true;
+  }
+});
+const up = e => { ptrs.delete(e.pointerId); if (ptrs.size < 2) lastDist = 0; };
+svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+svg.addEventListener('click', e => {
+  if (!adding || moved) return;
+  const n = prompt('Nombre de la marca (ej.: Meditación #4, Carta, Salto)'); if (!n) return;
+  const [x,y] = pt(e); mine.push({x:Math.round(x), y:Math.round(y), n:n.slice(0,60), d:(prompt('Nota (opcional)')||'').slice(0,200)});
+  save(); document.getElementById('add').click();
+});
+draw();
+
+// ===== TROFEOS =====
+// [nombre, tipo, qué hacer, oculto?]
+const PHASES = [
+ ['Fase 1 · Historia (60-80 h)', 'Juega la historia con calma. Explora a la vez: quita niebla, escanea vehículos y animales con el WAiNK y medita en cada punto que veas. Guarda manualmente a menudo.', [
+  ['Just Like Paradise','Bronce','Completa la primera misión, «Gone Fishing».',1],
+  ['Trust','Bronce','Completa la misión «Breakfast Run».',1],
+  ['Paradise Lost','Bronce','Termina el Capítulo 1.',1],
+  ['T**s Ass Drug Money','Bronce','Termina el Capítulo 2.',1],
+  ['Vice City, Baby!','Bronce','Termina el Capítulo 3.',1],
+  ['Break the Bank','Bronce','Completa «The Cartel Heist».',1],
+  ['Family Matters','Bronce','Completa «Child\'s Play».',1],
+  ['DWNFALL','Bronce','Completa «Headliners».',1],
+  ['Hi-Jacked','Bronce','Completa «VCIA Takedown».',1],
+  ['Snow Storm','Bronce','Completa «Operation Savage Glory».',1],
+  ['Top Of The World, Ma','Bronce','Termina el Capítulo 4.',1],
+  ['You Gotta Know When to Get Off','Oro','Completa la misión final de la historia.',1],
+  ['Gunslinger','Bronce','Mata a 5 enemigos en un solo uso de Combat Focus.'],
+  ['Stick Fiddler','Bronce','Termina cualquier videojuego dentro del juego.'],
+  ['Baited My Tackle','Bronce','Gana a Cal en un desafío de pesca.'],
+  ['Positive Mental Attitude','Bronce','Medita en los 18 puntos de meditación. Hazlo según aparezcan (algunas guías dudan si alguno es perdible).'],
+ ]],
+ ['Fase 2 · Crimen, actividades y secundarias (~40 h)', 'Con la historia avanzada (o terminada), ve a por los robos, los encargos y las misiones de personajes secundarios.', [
+  ['Master of None','Bronce','Prueba los 9 tipos de actividad al menos una vez.'],
+  ['Hot Together','Bronce','Con tu pareja, pierde un nivel de búsqueda de 4 estrellas.'],
+  ['Retail Therapy','Bronce','Con tu pareja, roba 3 tiendas seguidas mientras te buscan.'],
+  ['Sneakthief','Bronce','Roba una joyería sin que te detecten.'],
+  ['A Classic Blitz Play','Bronce','Roba un furgón blindado o una cámara acorazada y escapa.'],
+  ['Maximum Withdrawal','Plata','Roba 5 de las 8 grandes cámaras de banco y escapa.'],
+  ['Pest Control','Bronce','Roba una operación de cada una de las 9 bandas.'],
+  ['Dime on the Dollar','Bronce','Blanquea 250.000 $ en billetes marcados.'],
+  ['Treat Yo Self','Bronce','Gasta 100.000 $ en tiendas.'],
+  ['Little Boxes','Bronce','Compra los 8 garajes.'],
+  ['On the Spot','Bronce','Registra 10 vehículos a través de Moses.'],
+  ['Strangers & Freaks','Plata','Completa 8 historias de Strangers & Freaks que cuenten.'],
+  ['Road to Rehabilitation','Bronce','Termina la línea de misiones de Andy (Lucía).',1],
+  ['This Was No Boat Accident','Bronce','Termina la búsqueda del tesoro de Kenton.',1],
+  ['The Lone Rider','Bronce','Completa los 5 trabajos de Billy.',1],
+  ['Supply & Demand','Bronce','Entrega los 16 coches de la lista de deseos de Randy.',1],
+  ['Spin On This!','Bronce','Completa los trabajos de Tyrone (Jason).',1],
+  ['Fair Game','Bronce','Completa una baraja de caza para Bret.',1],
+  ['Personal Best','Bronce','Sube la Fuerza al máximo con los dos protagonistas.',1],
+  ['Actions Speak Louder','Bronce','Consigue 500 acciones en el Perfil Criminal.',1],
+ ]],
+ ['Fase 3 · Secretos rápidos (~2 h)', 'Trofeos ocultos sueltos. Se pueden hacer en cualquier momento con mundo libre.', [
+  ['Catch Me If You Can','Bronce','Roba un avión de pasajeros aparcado en el VCIA y vuela 1 km.',1],
+  ['Challenging Tank','Bronce','Roba un tanque en Mile Zero Air Station y combate con él.',1],
+  ['In the Beginning','Bronce','Tómate un Apple Martini en el bar de la azotea de Ocean View.',1],
+  ['Capital Offense','Bronce','Saca el Banshee del concesionario atravesando el escaparate.',1],
+  ['Let\'s Go Bowling','Bronce','Llévate 3 objetos de valor de Kingpin Bowling.',1],
+  ['Bad Luck, I Guess','Bronce','Vuelve a robar Payday Loans de Little Cuba con Lucía y escapa a pie.',1],
+  ['The Truth Is Out There','Bronce','Presencia la abducción OVNI cerca del Starlet Motel.',1],
+  ['Ten Pin','Bronce','Tira a 10 personas de sus motos en 60 segundos.',1],
+ ]],
+ ['Fase 4 · Coleccionables y 100% (~80-100 h)', 'La parte larga. Usa tus marcas del mapa para llevar la cuenta de lo que ya has hecho.', [
+  ['The Goodtime State','Bronce','Despeja la niebla de todo Leonida.'],
+  ['Whip It Good','Bronce','Escanea 100 vehículos distintos.'],
+  ['You WAiNKer!','Plata','Usa el WAiNK en 100 lugares escaneables.'],
+  ['Earn Cash, Not Kudos','Bronce','Gana carreras en 20 ubicaciones distintas.'],
+  ['Top Fun','Bronce','Gana una carrera de drones en las 14 ubicaciones.'],
+  ['The Shootist','Plata','Consigue oro en los 42 desafíos del campo de tiro.'],
+  ['Don\'t Touch My Deck','Plata','Completa 3 de las 18 colecciones de cartas.'],
+  ['Cunning Stunts','Plata','Completa 250 de las 397 acrobacias (saltos, pasos bajo puentes, vuelos a cuchillo, base jumps).'],
+  ['One Last Thing','Bronce','Completa 50 de los 80 desafíos.'],
+  ['A Long Road','Oro','Llega al 100% de compleción (según guías: ~200 vehículos y ~100 animales escaneados, 70 desafíos, acrobacias, historias secundarias e historia).'],
+ ]],
+ ['Fase 5 · Platino', 'Revisa la lista de trofeos de la PS5 por si se te escapó alguno.', [
+  ['Vice Got a Price!','Platino','Consigue todos los demás trofeos.'],
+ ]],
+];
+
+const done = new Set(JSON.parse(localStorage.done || '[]'));
+const total = PHASES.reduce((s,p) => s + p[2].length, 0);
+document.getElementById('phases').innerHTML = PHASES.map(([title,tip,list]) => `<div class="phase"><h3>${title}</h3><p class="note">${tip}</p>
+  ${list.map(([n,tier,d,h]) => `<label class="t ${h?'h':''}"><input type="checkbox" data-n="${esc(n)}">
+  <div><span class="tier ${tier}">${tier}</span> <b>${esc(n)}</b>${h?'<span class="tag">oculto</span>':''}<div class="d note">${d}</div></div></label>`).join('')}</div>`).join('');
+
+function refresh(){
+  document.querySelectorAll('.t input').forEach(c => { c.checked = done.has(c.dataset.n); c.closest('.t').classList.toggle('done', c.checked); });
+  document.getElementById('count').textContent = `${done.size} / ${total} trofeos`;
+  document.getElementById('prog').style.width = done.size/total*100 + '%';
+  localStorage.done = JSON.stringify([...done]);
+}
+document.getElementById('phases').onchange = e => { const n = e.target.dataset.n; e.target.checked ? done.add(n) : done.delete(n); refresh(); };
+const tog = (id,cls) => { const c = document.getElementById(id); const f = () => document.body.classList.toggle(cls, c.checked); c.onchange = f; f(); };
+tog('spoil','spoil'); tog('hideDone','hideDone');
+document.getElementById('clear').onclick = () => { if (confirm('¿Borrar todo tu progreso de trofeos?')) { done.clear(); refresh(); } };
+refresh();
+</script>
+</body>
+</html>
